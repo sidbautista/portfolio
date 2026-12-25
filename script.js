@@ -1,0 +1,10 @@
+const f=[...document.querySelectorAll('.f')];
+const on=k=>f.forEach(e=>e.classList.toggle('on',e.dataset.k===k));
+f.forEach(e=>['mouseenter','focus','click'].forEach(t=>e.addEventListener(t,()=>on(e.dataset.k))));
+const c=document.getElementById('copy');
+c.onclick=()=>{const m=document.querySelector('.mail');const sel=()=>{getSelection().selectAllChildren(m);c.textContent='Selected, now copy it'};
+navigator.clipboard?navigator.clipboard.writeText(m.textContent).then(()=>c.textContent='Copied',sel):sel()};
+const ph=document.getElementById('photo');
+const noPhoto=()=>ph.hidden=true;ph.addEventListener('error',noPhoto);if(ph.complete&&!ph.naturalWidth)noPhoto();
+document.getElementById('msg').addEventListener('submit',e=>{e.preventDefault();const v=i=>document.getElementById(i).value;
+location.href='mailto:bautistamiguelvictorsid@gmail.com?subject='+encodeURIComponent(v('sub'))+'&body='+encodeURIComponent(v('tx')+'\n\n'+v('nm'))});
