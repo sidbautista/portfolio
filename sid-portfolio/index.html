@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sid Bautista portfolio</title>
+<meta name="description" content="Sid Bautista: data extraction automation and AWS data operations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="band top"><div class="wrap">
+<nav aria-label="Main"><a class="brand" href="#home">Sid Bautista</a><div><a href="#aws">AWS</a><a href="#etl">ETL</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<header id="home" class="hero">
+<div class="intro">
+<p class="who">AWS Cloud &amp; Data Operations · ETL</p>
+<h1>Miguel Victor Sid G. <mark>Bautista</mark></h1>
+<p>I support AWS data workflows: monitoring Glue jobs, tracing files and records, and finding why data did not process. I also build ETL Data Extraction Templates (DETs) in Groovy.</p>
+<div class="btns"><a class="btn solid" href="assets/Sid-Bautista-CV.pdf" download>Download my CV</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<figure class="portrait"><span class="initials" aria-hidden="true">SB</span><img id="photo" src="assets/photo.jpg" alt="Portrait of Miguel Victor Sid G. Bautista">
+<figcaption><strong>Miguel Victor Sid G. Bautista</strong><span>AWS Cloud &amp; Data Operations</span></figcaption></figure>
+</header>
+</div></div>
+<main class="wrap">
+<section id="aws"><h2>My AWS Skills</h2><ul class="services"><li><img src="assets/icons/s3.svg" alt="" width="48" height="48"><h3>Amazon S3</h3><p>Check for uploaded, processed, missing and wrongly routed files.</p></li><li><img src="assets/icons/glue.svg" alt="" width="48" height="48"><h3>AWS Glue</h3><p>Monitor and manually run ETL jobs, then investigate results and failures.</p></li><li><img src="assets/icons/cloudwatch.svg" alt="" width="48" height="48"><h3>Amazon CloudWatch</h3><p>Read logs to confirm file pickup and trace processing issues.</p></li><li><img src="assets/icons/dynamodb.svg" alt="" width="48" height="48"><h3>Amazon DynamoDB</h3><p>Find missing, duplicate, changed or inconsistent records.</p></li><li><img src="assets/icons/transfer.svg" alt="" width="48" height="48"><h3>AWS Transfer Family</h3><p>Manage and validate SSH public keys and locate client uploads.</p></li><li><img src="assets/icons/beanstalk.svg" alt="" width="48" height="48"><h3>AWS Elastic Beanstalk</h3><p>Monitor application and server health.</p></li></ul>
+<h3 class="flow">How I Support AWS Data Workflows</h3>
+<ol class="steps">
+<li class="a"><strong>Locate the file</strong><span>When a client uploads a file, check the AWS Transfer Family account to find its directory.</span></li>
+<li class="b"><strong>Check the Glue job</strong><span>Check the Glue script run to confirm the file processed successfully.</span></li>
+<li class="c"><strong>Investigate gaps</strong><span>Check DynamoDB and CloudWatch logs for unprocessed data and the reasons behind it.</span></li>
+<li class="d"><strong>Report back</strong><span>Tell the Account Manager why some data was not processed, so they can inform the client.</span></li>
+</ol>
+<div class="pipeline">
+<h3>Staging Environment Testing</h3>
+<p>Client files are tested in staging to find processing issues and agree on a fix.</p>
+<ol class="run">
+<li><strong>Drop the file</strong><span>Upload the client's file to staging</span></li>
+<li><strong>Check the Glue script</strong><span>Confirm how the run finished</span></li>
+<li><strong>Review the logs</strong><span>Trace errors and their cause</span></li>
+</ol>
+<div class="branch">
+<p class="cond">If mandatory data is incomplete, I give the Account Manager a resolution:</p>
+<div class="outcomes"><div><strong>Client action</strong><span>What the client needs to change</span></div><div><strong>Our action</strong><span>What we will do to process the data successfully</span></div></div>
+<p class="end">The Account Manager then updates the client.</p>
+</div>
+</div>
+</section>
+<section id="etl"><h2>ETL: How I Build a Data Extraction Template (DET)</h2><ol class="steps">
+<li class="a"><strong>Read the file</strong><span>Study the structure of the XLSX, CSV, HTML, EML, TXT, Word or PDF file.</span></li>
+<li class="b"><strong>Map the rules</strong><span>Decide which fields to extract and how the output should be structured.</span></li>
+<li class="c"><strong>Extract</strong><span>Write the DET in Groovy, using ReGex where needed.</span></li>
+<li class="d"><strong>Verify</strong><span>Test in Java for accuracy, structure and business rules.</span></li>
+</ol>
+<div class="sample"><div class="demo">
+<div class="pane"><h3>order.eml (input)</h3><pre>From: orders@example.com
+Subject: Purchase order <button class="f a" data-k="a">PO-10482</button>
+
+Please deliver <button class="f c" data-k="c">24</button> units of
+item <button class="f b" data-k="b">KB-2201</button> no later than
+<button class="f d" data-k="d">15/01/2027</button>.</pre></div>
+<div class="pane"><h3>extracted.json (output)</h3><pre>{
+  "poNumber": <button class="f a" data-k="a">"PO-10482"</button>,
+  "itemCode": <button class="f b" data-k="b">"KB-2201"</button>,
+  "quantity": <button class="f c" data-k="c">24</button>,
+  "deliveryDate": <button class="f d" data-k="d">"2027-01-15"</button>
+}</pre></div>
+</div>
+<p class="note">Made-up sample, not client data. Point at or tap a highlight to see where each value goes.</p>
+
+</div></section>
+<section id="work"><h2>Experience</h2><div class="timeline">
+<article class="job"><div class="when">Nov 2023 – Nov 2026</div><div>
+<h3>Junior Tech Support, Data Mapper and Service Desk</h3><div>DCExcel BPO / Portalink AU</div>
+<h4>AWS operations and data support</h4><ul><li>Monitored and ran AWS Glue ETL jobs and investigated failures.</li><li>Traced missing or misrouted files in S3 and checked pickup in CloudWatch logs.</li><li>Checked DynamoDB records and resolved data issues in MySQL.</li><li>Managed SSH public keys in Transfer Family and monitored Elastic Beanstalk health.</li><li>Handled Jira requests covering file processing, databases, AWS and integrations.</li></ul>
+<h4>Data extraction</h4><ul><li>Built custom DETs in Groovy for XLSX, CSV, HTML, EML, TXT, Word and PDF files.</li><li>Tested extracted data in Java against each client's business rules.</li><li>Built reusable logic so future files in the same layout extract automatically.</li></ul></div></article>
+<article class="job"><div class="when">Apr 2023 – Jun 2023</div><div><h3>Front-End Developer Trainee</h3><div>Ground Guru x Ditosoft Training</div><ul><li>Fixed bugs and built feature updates in Angular.</li><li>Collaborated using GitHub and GitKraken.</li></ul></div></article>
+<article class="job"><div class="when">Dec 2018 – Feb 2019</div><div><h3>Technical Trainee</h3><div>Creotec Immersion</div><ul><li>Helped check products and identify defects during a manufacturing immersion.</li></ul></div></article>
+<article class="job"><div class="when">2019 – 2023</div><div><h3>BS Computer Engineering</h3><div>Polytechnic University of the Philippines, Biñan Campus</div><div>Dean's Lister / President's List</div></div></article>
+</div></section>
+
+<section id="skills"><h2>Skills</h2>
+<h3 class="group">AWS Services</h3><ul class="logos big"><li><img src="assets/icons/s3.svg" alt="" width="24" height="24"><span>Amazon S3</span></li><li><img src="assets/icons/glue.svg" alt="" width="24" height="24"><span>AWS Glue</span></li><li><img src="assets/icons/cloudwatch.svg" alt="" width="24" height="24"><span>Amazon CloudWatch</span></li><li><img src="assets/icons/dynamodb.svg" alt="" width="24" height="24"><span>Amazon DynamoDB</span></li><li><img src="assets/icons/transfer.svg" alt="" width="24" height="24"><span>AWS Transfer Family</span></li><li><img src="assets/icons/beanstalk.svg" alt="" width="24" height="24"><span>AWS Elastic Beanstalk</span></li></ul>
+<h3 class="group">Programming Languages and Front-End Development</h3><ul class="logos"><li><img src="assets/icons/groovy.svg" alt="" width="24" height="24"><span>Groovy</span></li><li><img src="assets/icons/java.svg" alt="" width="24" height="24"><span>Java</span></li><li><img src="assets/icons/python.svg" alt="" width="24" height="24"><span>Python</span></li><li><img src="assets/icons/cplusplus.svg" alt="" width="24" height="24"><span>C++</span></li><li><img src="assets/icons/visualbasic.svg" alt="" width="24" height="24"><span>Visual Basic</span></li><li><img src="assets/icons/javascript.svg" alt="" width="24" height="24"><span>JavaScript</span></li><li><img src="assets/icons/html5.svg" alt="" width="24" height="24"><span>HTML</span></li><li><img src="assets/icons/css3.svg" alt="" width="24" height="24"><span>CSS</span></li><li><img src="assets/icons/sass.svg" alt="" width="24" height="24"><span>SCSS</span></li><li><img src="assets/icons/angular.svg" alt="" width="24" height="24"><span>Angular</span></li><li><span>ReGex</span></li><li><img src="assets/icons/mysql.svg" alt="" width="24" height="24"><span>MySQL</span></li><li><img src="assets/icons/spring.svg" alt="" width="24" height="24"><span>Spring Batch</span></li></ul>
+<h3 class="group">Tools</h3><ul class="logos"><li><img src="assets/icons/git.svg" alt="" width="24" height="24"><span>Git</span></li><li><img src="assets/icons/github.svg" alt="" width="24" height="24"><span>GitHub</span></li><li><img src="assets/icons/bitbucket.svg" alt="" width="24" height="24"><span>Bitbucket</span></li><li><img src="assets/icons/gitkraken.svg" alt="" width="24" height="24"><span>GitKraken</span></li><li><img src="assets/icons/jira.svg" alt="" width="24" height="24"><span>Jira</span></li><li><img src="assets/icons/postman.svg" alt="" width="24" height="24"><span>Postman</span></li><li><span>Freshdesk</span></li></ul>
+</section>
+<section id="projects"><h2>Projects</h2><div class="projects">
+<div class="project a2"><h3>500+ extraction scripts</h3><p>Project-based Data Extraction Templates.</p></div>
+<div class="project b2"><h3>Baybayin Translator</h3><p>Web app that translates text into Baybayin.</p></div>
+<div class="project c2"><h3>Vonz Maintenance</h3><p>Front-end website project.</p></div>
+<div class="project d2"><h3>College portfolio</h3><p>My earlier site from my student days.</p><p><a href="https://sidbautista.github.io/home" target="_blank" rel="noopener">Visit the old portfolio</a></p></div>
+</div></section>
+</main>
+<footer id="contact" class="band"><div class="wrap contact">
+<div><h2>Let's work together</h2>
+<p>I'm looking for roles where I can use and grow my AWS skills.</p>
+<ul class="roles"><li>Cloud Engineer</li><li>Data Engineer</li><li>ETL Developer</li><li>Cloud Support</li><li>Application Support</li><li>Technical Support</li></ul>
+<p>Based in Biñan, Laguna, Philippines</p>
+<p class="mail">bautistamiguelvictorsid@gmail.com</p>
+<div class="btns"><button class="btn solid" id="copy" type="button">Copy email</button><a class="btn" href="assets/Sid-Bautista-CV.pdf" download>Download my CV</a><a class="btn" href="https://github.com/sidbautista" target="_blank" rel="noopener">GitHub</a></div></div>
+<form id="msg"><label for="nm">Your name</label><input id="nm" required><label for="sub">Role or subject</label><input id="sub" required><label for="tx">Message</label><textarea id="tx" rows="5" required></textarea>
+<button class="btn solid" type="submit">Write email</button><small>This opens your email app with the message filled in.</small></form>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
